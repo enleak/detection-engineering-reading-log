@@ -9,6 +9,7 @@ A private place to track detection-engineering research, reading progress, and t
 | Queued | [A Five-Year Retrospective on Detection as Code](https://www.magonia.io/research/a-five-year-retrospective-on-detection-as-code/) | Magonia | Detection as Code | 2026-10-21 | — |
 | Queued | [Detectors as Code](https://www.magonia.io/research/detectors-as-code/) | Magonia | Detection engineering | 2026-10-21 | — |
 | Queued | [Test-Driven Development](https://martinfowler.com/bliki/TestDrivenDevelopment.html?ref=magonia.io) | Martin Fowler | Testing methodology | 2026-10-21 | — |
+| Finished | [Alerting and Detection Strategy Framework](https://blog.palantir.com/alerting-and-detection-strategy-framework-52dc33722df2) | Palantir | Detection strategy and alert lifecycle | 2026-10-21 | ADS framework covering documentation, blind spots, validation, peer review, and response guidance. |
 
 ## Status key
 
