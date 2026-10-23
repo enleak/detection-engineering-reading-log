@@ -11,6 +11,7 @@ A private place to track detection-engineering research, reading progress, and t
 | Queued | [Test-Driven Development](https://martinfowler.com/bliki/TestDrivenDevelopment.html?ref=magonia.io) | Martin Fowler | Testing methodology | 2026-10-21 | — |
 | Finished | [Alerting and Detection Strategy Framework](https://blog.palantir.com/alerting-and-detection-strategy-framework-52dc33722df2) | Palantir | Detection strategy and alert lifecycle | 2026-10-21 | ADS framework covering documentation, blind spots, validation, peer review, and response guidance. |
 | Queued | [Log Health Monitoring](https://www.lopes.id/log/log-health-monitoring/) | Joe Lopes (lopes.log) | SIEM ingestion health and anomaly detection | 2026-10-22 | — |
+| Queued | [How to ensure SIEM health and data quality](https://expel.com/cyberspeak/how-to-ensure-siem-health-and-data-quality/) | Expel | SIEM health monitoring and data quality | 2026-10-22 | — |
 
 ## Status key
 
