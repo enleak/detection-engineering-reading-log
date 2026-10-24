@@ -14,6 +14,8 @@ A private place to track detection-engineering research, reading progress, and t
 | Queued | [How to ensure SIEM health and data quality](https://expel.com/cyberspeak/how-to-ensure-siem-health-and-data-quality/) | Expel | SIEM health monitoring and data quality | 2026-10-22 | — |
 | Queued | [Percentiles vs Averages](https://clickhouse.com/resources/engineering/percentiles-vs-averages) | ClickHouse | Percentiles and latency measurement | 2026-10-24 | — |
 | Queued | [Tail Latency](https://clickhouse.com/resources/engineering/tail-latency) | ClickHouse | Tail latency and system performance | 2026-10-24 | — |
+| Queued | [No More Parser Maintenance: Why Detection Engineering Can't Work Without a Pipeline That Keeps Up](https://www.axoflow.com/blog/detection-engineering-data-quality-log-pipeline) | Axoflow | Data quality, log pipelines, and detection reliability | 2026-10-24 | — |
+| Queued | [Detection Validation and Decay](https://socprime.com/blog/detection-validation-and-decay/) | SOC Prime | Detection validation and silent rule decay | 2026-10-24 | — |
 
 ## Status key
 
