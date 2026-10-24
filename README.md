@@ -12,6 +12,8 @@ A private place to track detection-engineering research, reading progress, and t
 | Finished | [Alerting and Detection Strategy Framework](https://blog.palantir.com/alerting-and-detection-strategy-framework-52dc33722df2) | Palantir | Detection strategy and alert lifecycle | 2026-10-21 | ADS framework covering documentation, blind spots, validation, peer review, and response guidance. |
 | Queued | [Log Health Monitoring](https://www.lopes.id/log/log-health-monitoring/) | Joe Lopes (lopes.log) | SIEM ingestion health and anomaly detection | 2026-10-22 | — |
 | Queued | [How to ensure SIEM health and data quality](https://expel.com/cyberspeak/how-to-ensure-siem-health-and-data-quality/) | Expel | SIEM health monitoring and data quality | 2026-10-22 | — |
+| Queued | [Percentiles vs Averages](https://clickhouse.com/resources/engineering/percentiles-vs-averages) | ClickHouse | Percentiles and latency measurement | 2026-10-24 | — |
+| Queued | [Tail Latency](https://clickhouse.com/resources/engineering/tail-latency) | ClickHouse | Tail latency and system performance | 2026-10-24 | — |
 
 ## Status key
 
