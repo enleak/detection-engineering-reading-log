@@ -18,6 +18,7 @@ A private place to track detection-engineering research, reading progress, and t
 | Queued | [Detection Validation and Decay](https://socprime.com/blog/detection-validation-and-decay/) | SOC Prime | Detection validation and silent rule decay | 2026-10-24 | — |
 | Queued | [Building a CI/CD Pipeline for RunReveal Detections: Detections-as-Code in Action](https://blog.runreveal.com/runreveal-detection-cicd-guide/) | RunReveal | Detection as Code, CI/CD, testing, and deployment | 2026-10-26 | — |
 | Queued | [The Engineer's Guide to Elastic Detections as Code](https://www.elastic.co/security-labs/blog/detection-as-code-timeline-and-new-features) | Elastic Security Labs | Detection as Code tooling and workflows | 2026-10-26 | — |
+| Queued | [Record P90, P95, and P99 aggregations](https://www.tines.com/stories/whats-new/record-charts-p90-p95-and-p99-aggregations/) | Tines | Tail percentiles in record charts, dashboards, and query API | 2026-10-26 | — |
 
 ## Status key
 
