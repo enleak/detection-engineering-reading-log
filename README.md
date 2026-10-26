@@ -16,6 +16,8 @@ A private place to track detection-engineering research, reading progress, and t
 | Queued | [Tail Latency](https://clickhouse.com/resources/engineering/tail-latency) | ClickHouse | Tail latency and system performance | 2026-10-24 | — |
 | Queued | [No More Parser Maintenance: Why Detection Engineering Can't Work Without a Pipeline That Keeps Up](https://www.axoflow.com/blog/detection-engineering-data-quality-log-pipeline) | Axoflow | Data quality, log pipelines, and detection reliability | 2026-10-24 | — |
 | Queued | [Detection Validation and Decay](https://socprime.com/blog/detection-validation-and-decay/) | SOC Prime | Detection validation and silent rule decay | 2026-10-24 | — |
+| Queued | [Building a CI/CD Pipeline for RunReveal Detections: Detections-as-Code in Action](https://blog.runreveal.com/runreveal-detection-cicd-guide/) | RunReveal | Detection as Code, CI/CD, testing, and deployment | 2026-10-26 | — |
+| Queued | [The Engineer's Guide to Elastic Detections as Code](https://www.elastic.co/security-labs/blog/detection-as-code-timeline-and-new-features) | Elastic Security Labs | Detection as Code tooling and workflows | 2026-10-26 | — |
 
 ## Status key
 
