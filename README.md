@@ -21,6 +21,9 @@ A private place to track detection-engineering research, reading progress, and t
 | Queued | [Record P90, P95, and P99 aggregations](https://www.tines.com/stories/whats-new/record-charts-p90-p95-and-p99-aggregations/) | Tines | Tail percentiles in record charts, dashboards, and query API | 2026-10-26 | — |
 | Queued | [Testing](https://docs.panther.com/detections/testing) | Panther | Detection unit testing, test events, and mocks | 2026-10-26 | — |
 | Queued | [What is OCSF and How Do You Implement It?](https://www.datadoghq.com/knowledge-center/ocsf/) | Datadog | OCSF, security log normalization, and telemetry pipelines | 2026-10-30 | — |
+| Queued | [When Your Parser Breaks: Schema Drift and Detection Gaps That Sneak Up On You](https://axoflow.com/blog/parser-schema-drift-detection-gaps) | Axoflow | Parser schema drift and detection gaps | 2026-11-05 | — |
+| Queued | [Troubleshoot Parsers](https://www.sumologic.com/help/docs/cse/troubleshoot/troubleshoot-parsers/) | Sumo Logic | Cloud SIEM parser troubleshooting | 2026-11-05 | — |
+| Queued | [Enterprise SIEMs miss 76 percent of attack techniques](https://betanews.com/article/enterprise-siems-miss-76-percent-of-attack-techniques/) | BetaNews | SIEM detection coverage gaps | 2026-11-05 | — |
 
 ## Status key
 
