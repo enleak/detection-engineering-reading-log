@@ -24,6 +24,13 @@ A private place to track detection-engineering research, reading progress, and t
 | Queued | [When Your Parser Breaks: Schema Drift and Detection Gaps That Sneak Up On You](https://axoflow.com/blog/parser-schema-drift-detection-gaps) | Axoflow | Parser schema drift and detection gaps | 2026-11-05 | — |
 | Queued | [Troubleshoot Parsers](https://www.sumologic.com/help/docs/cse/troubleshoot/troubleshoot-parsers/) | Sumo Logic | Cloud SIEM parser troubleshooting | 2026-11-05 | — |
 | Queued | [Enterprise SIEMs miss 76 percent of attack techniques](https://betanews.com/article/enterprise-siems-miss-76-percent-of-attack-techniques/) | BetaNews | SIEM detection coverage gaps | 2026-11-05 | — |
+| Queued | [Automating cybersecurity threat detections with GitLab CI/CD](https://about.gitlab.com/blog/automating-cybersecurity-threat-detections-with-gitlab-ci-cd/) | GitLab | Detection as Code and CI/CD | 2026-11-20 | — |
+| Queued | [Zero Chaos: Scaling Detection Engineering at the Speed of Software, with Detection As Code](https://www.rapid7.com/blog/post/dr-scaling-engineering-detection-as-code/) | Rapid7 | Scaling detection engineering with Detection as Code | 2026-11-20 | — |
+| Queued | [Build, test, and scale detections as code with Datadog Cloud SIEM](https://www.datadoghq.com/blog/detection-as-code-cloud-siem/) | Datadog | Detection as Code, testing, and Cloud SIEM | 2026-11-20 | — |
+| Queued | [Building a CI/CD pipeline for Sigma rules](https://andreafortuna.org/2026/06/22/sigma-cicd-pipeline/) | Andrea Fortuna | Sigma rule CI/CD | 2026-11-20 | — |
+| Queued | [Applying software engineering discipline to threat detection](https://andreafortuna.org/2026/06/17/detection-as-code/) | Andrea Fortuna | Detection as Code methodology | 2026-11-20 | — |
+| Queued | [My Sigma rule was silently failing and the test suite didn't catch it](https://dev.to/tiltedlunar123/my-sigma-rule-was-silently-failing-and-the-test-suite-didnt-catch-it-1775) | DEV Community | Sigma rule testing and silent failures | 2026-11-20 | — |
+| Queued | [Introducing Threatest, a CLI and Go framework for end-to-end testing of threat detection rules](https://securitylabs.datadoghq.com/articles/threatest-end-to-end-testing-threat-detection/) | Datadog Security Labs | End-to-end detection testing | 2026-11-20 | — |
 
 ## Status key
 
