@@ -1,6 +1,6 @@
 # Detection Engineering Reading Log
 
-A private place to track detection-engineering research, reading progress, and takeaways.
+A collection of detection engineering blogs and reading material.
 
 ## Reading queue
 
