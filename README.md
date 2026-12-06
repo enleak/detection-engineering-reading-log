@@ -43,24 +43,11 @@ A private place to track detection-engineering research, reading progress, and t
 | Finished | [99% False Positives: A Qualitative Study of SOC Analysts' Perspectives on Security Alarms](https://www.usenix.org/conference/usenixsecurity22/presentation/alahmadi) | USENIX Security 2022 | Alert quality and false positives | 2026-12-06 | — |
 | Finished | [Testing and validation in the modern security operations center](https://www.zscaler.com/blogs/cybersecurity-best-practices/testing-validation-security-operations-center) | Zscaler | SOC testing and validation | 2026-12-06 | — |
 | Finished | [Monitor the health and audit the integrity of your Microsoft Sentinel analytics rules](https://learn.microsoft.com/en-us/azure/sentinel/monitor-analytics-rule-integrity) | Microsoft | Rule health monitoring | 2026-12-06 | — |
-
-## Status key
-
-- **Queued** — saved for later
-- **Reading** — in progress
-- **Finished** — completed
-
-## Notes template
-
-Copy this section when you finish or want to capture thoughts:
-
-```markdown
-### Resource title
-
-- **Status:** Reading
-- **Started:** YYYY-MM-DD
-- **Finished:** YYYY-MM-DD
-- **Key ideas:**
-- **How this applies to detection engineering:**
-- **Questions / follow-ups:**
-```
+| Finished | [Threatest repository](https://github.com/DataDog/threatest) | Datadog | End-to-end detection testing framework | 2026-12-06 | — |
+| Finished | [Correlation Rules](https://developer.crowdstrike.com/ngsiem/correlation-rules/) | CrowdStrike | NG-SIEM correlation rule reference | 2026-12-06 | — |
+| Finished | [Atomic Red Team adds tests for cloud and containers](https://www.zscaler.com/blogs/cybersecurity-best-practices/art-cloud-containers) | Zscaler | Cloud and container attack tests | 2026-12-06 | — |
+| Finished | [SSA Detection Testing](https://github.com/splunk/security_content/wiki/SSA-Detection-Testing/71ef9394011a347e9c5cc9af9b8c531b6cd502fb) | Splunk | Detection CI testing with recorded attack data | 2026-12-06 | — |
+| Finished | [Summiting the Pyramid overview](https://center-for-threat-informed-defense.github.io/summiting-the-pyramid/overview/) | MITRE CTID | Detection quality and robustness framework | 2026-12-06 | — |
+| Finished | [AI Detection Engineering: Write, Test & Tune Rules](https://panther.com/blog/ai-detection-engineering) | Panther | AI-assisted rule authoring and testing | 2026-12-06 | — |
+| Finished | [Using panther-analysis](https://docs.panther.com/panther-developer-workflows/detections-repo) | Panther | Experimental detection status and release workflow | 2026-12-06 | — |
+| Finished | [Supported Platforms](https://stratus-red-team.cloud/attack-techniques/supported-platforms/) | Stratus Red Team | Cloud emulation platform coverage | 2026-12-06 | — |
