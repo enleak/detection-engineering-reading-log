@@ -51,3 +51,4 @@ A collection of detection engineering blogs and reading material.
 | Finished | [AI Detection Engineering: Write, Test & Tune Rules](https://panther.com/blog/ai-detection-engineering) | Panther | AI-assisted rule authoring and testing | 2026-12-06 | — |
 | Finished | [Using panther-analysis](https://docs.panther.com/panther-developer-workflows/detections-repo) | Panther | Experimental detection status and release workflow | 2026-12-06 | — |
 | Finished | [Supported Platforms](https://stratus-red-team.cloud/attack-techniques/supported-platforms/) | Stratus Red Team | Cloud emulation platform coverage | 2026-12-06 | — |
+| Finished | [Autonomous threat hunting: a closed-loop hunt agent you can adapt](https://tresscross.blog/blog/technical+blogs/autonomous+threat+hunting+-+a+closed-loop+hunt+agent+you+can+adapt) | tresscross | Autonomous threat hunting and agent workflows | 2026-12-07 | — |
