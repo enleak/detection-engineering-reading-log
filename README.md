@@ -50,6 +50,11 @@ A collection of detection engineering blogs and reading material.
 | Finished | [AI Detection Engineering: Write, Test & Tune Rules](https://panther.com/blog/ai-detection-engineering) | Panther | AI-assisted rule authoring and testing | 2026-12-06 | — |
 | Finished | [Using panther-analysis](https://docs.panther.com/panther-developer-workflows/detections-repo) | Panther | Experimental detection status and release workflow | 2026-12-06 | — |
 | Finished | [Supported Platforms](https://stratus-red-team.cloud/attack-techniques/supported-platforms/) | Stratus Red Team | Cloud emulation platform coverage | 2026-12-06 | — |
+| Finished | [Announcing Detection Rules as Code with CI/CD](https://scanner.dev/blog/announcing-detection-rules-as-code-with-ci-cd) | Scanner | Part 5 · Query-based detection tests | 2026-12-24 | Pair a YAML query with sample events, a fixed test time and expected results. |
+| Finished | [Think Like a Detection Engineer: Rule Writing Best Practices](https://panther.com/blog/think-like-a-detection-engineer-pt-2-rule-writing) | Panther | Part 5 · Positive and negative tests | 2026-12-24 | Change one condition at a time to check that each filter matters. |
+| Finished | [Creating Cost-Effective, Scalable Detections](https://www.rippling.com/blog/engineering-siem-part-3) | Rippling | Part 5 · YAML test fixtures | 2026-12-24 | Compare the shape of the test input with the records the detection actually receives. |
+| Finished | [How to Write Unit Tests for Stateful Panther Detections](https://help.panther.com/articles/8612500315-how-to-write-unit-tests-for-stateful-panther-detections) | Panther | Part 5 · Stateful unit tests | 2026-12-24 | Distinguish the state a rule reads from the state it writes. |
+| Finished | [How to Create a Code-Based Detection Workflow](https://panther.com/blog/how-to-create-a-code-based-detection) | Panther | Part 5 · Detection review workflow | 2026-12-24 | Keep tests alongside the rule so reviewers can see how expected behavior changes. |
 
 ## Becoming a Detection Engineer
 
@@ -68,6 +73,16 @@ A collection of detection engineering blogs and reading material.
 | Finished | [Data Replay (Beta)](https://docs.panther.com/detections/testing/data-replay) | Panther | Replaying historical logs against detections | 2026-12-06 | — |
 | Finished | [SSA Detection Testing](https://github.com/splunk/security_content/wiki/SSA-Detection-Testing/71ef9394011a347e9c5cc9af9b8c531b6cd502fb) | Splunk | Detection CI testing with recorded attack data | 2026-12-06 | — |
 | Queued | [Your Sigma Rule Converts Cleanly and Still Never Fires](https://ridgelinecyber.com/blog/detection-passes-every-check-still-never-fires/) | Ridgeline Cyber Defence | Misspelled fields and fixture tests | 2026-12-16 | Same failure as the OriginalFileName case; fix is true-positive and benign fixtures from real telemetry. |
+
+##### Unit testing · Finished readings
+
+For a query stored in YAML, test the query from the rule file against controlled events. Check the exact matches and include a near miss for each condition.
+
+- [Scanner — Announcing Detection Rules as Code with CI/CD](https://scanner.dev/blog/announcing-detection-rules-as-code-with-ci-cd) · Query-based detection tests
+- [Panther — Think Like a Detection Engineer: Rule Writing Best Practices](https://panther.com/blog/think-like-a-detection-engineer-pt-2-rule-writing) · Positive and negative tests
+- [Rippling — Creating Cost-Effective, Scalable Detections](https://www.rippling.com/blog/engineering-siem-part-3) · YAML test fixtures
+- [Panther — How to Write Unit Tests for Stateful Panther Detections](https://help.panther.com/articles/8612500315-how-to-write-unit-tests-for-stateful-panther-detections) · Stateful unit tests
+- [Panther — How to Create a Code-Based Detection Workflow](https://panther.com/blog/how-to-create-a-code-based-detection) · Detection review workflow
 
 #### Part 6 · What are we actually detecting?
 
